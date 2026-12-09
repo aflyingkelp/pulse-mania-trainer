@@ -87,6 +87,10 @@ Security limits: skin paths cannot address other filesystem/network locations; e
 
 ## Responsive interface and Trainer PP
 
-The map selector, settings, discovery, Dan packs, results and performance page use a fluid graphite/violet interface. Practice controls and map management are collapsible. Gameplay uses both screen width and height to size the field; imported receptors follow the same column zoom vertically. The HUD switches to a compact layout when side rails do not fit.
+The map selector uses a full-window catalog and tabbed inspector, with separate workspaces for discovery, Dan courses, practice, preferences and progress. Gameplay uses both screen width and height to size the field; imported receptors follow the same column zoom vertically. The HUD switches to a compact layout when side rails do not fit.
 
 Trainer PP (tPP) is a local estimate, separate from official osu! PP. Mania strain produces estimated stars, while 320/300/200/100/50 judgment accuracy controls the PP curve. Playback rate affects difficulty. No fail applies a 0.75 multiplier. Only complete manual imported-chart runs with map-OD lazer windows count; drills, practice, partial attempts, playback and No Holds do not. Each chart contributes its best eligible play across rates/modifiers, with descending 0.95 weights. The Performance page shows this weighted total, top plays and all session history. `web/performance.mjs` includes the algorithm references and license notice.
+
+## Session workspace
+
+The UI uses a persistent navigation rail and a viewport-sized song selector. The catalog and tabbed chart inspector scroll independently. Overview, Practice, and Files share a pinned Play dock; catalog selection supports arrows/Home/End and keeps its scroll position. On phones the catalog and chart setup are separate views above a bottom navigation bar. Preferences use category navigation and search across individual setting rows. Progress separates Best plays from a searchable session log with full/practice/partial filters.
