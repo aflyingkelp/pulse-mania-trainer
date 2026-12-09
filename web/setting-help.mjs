@@ -1,8 +1,8 @@
 export const SETTING_HELP={
  offset:'Input judgment correction only. Positive values compensate for consistently late key presses; this moves neither music nor notes. Use results or tap calibration after aligning audio and visuals.',
- audioOffset:'Moves music only, independently of visuals and input windows. Positive = music later; negative = music earlier. Changes apply on the next start or resume.',
- visualOffset:'Moves note animation only. Positive = notes reach the receptor later; negative = earlier. It does not change music, scoring or replay input times.',
- audioSync:'Aligns judgments with estimated sound arriving at your output device using its output timestamp. Disable only if your browser reports inaccurate timing. It cannot remove physical speaker/Bluetooth delay.',
+ audioOffset:'Audio latency correction. Moves music only, independently of visuals and input windows. Positive = music later; negative = music earlier. Changes apply on the next start or resume.',
+ visualOffset:'Visual latency correction. Moves note animation only. Positive = notes reach the receptor later; negative = earlier. It does not change music, scoring or replay input times.',
+ audioSync:'Automatic audio latency compensation. Aligns judgments with estimated sound arriving at your output device using its output timestamp. Disable only if your browser reports inaccurate timing. It cannot remove physical speaker/Bluetooth delay.',
  ruleset:'Selects judgment windows. Lazer follows map OD and hold-release lenience; trainer presets use fixed windows. Custom lets you enter your own windows. Scores remain trainer-specific.',
  odMode:'Use the map’s Overall Difficulty, or override it to train with easier or stricter timing windows.',
  od:'Higher OD narrows the timing windows in the lazer profile. This does not change note patterns or scroll speed.',
