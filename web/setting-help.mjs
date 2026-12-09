@@ -44,7 +44,7 @@ export const SETTING_HELP={
  autoHUD:'Uses a compact HUD on narrow, short or nearly full-width playfields. It hides detailed counts/session info there; turn off to show your complete custom layout.',
  hud:{},
 };
-const IDS={bindMode:'Select the key count whose bindings you want to edit. Click a lane button, then press its replacement key. Each lane needs a unique key.',previewKeys:'Key count shown by the live settings preview; this does not change the selected chart.',skinSelect:'Chooses built-in artwork or a skin imported on this device. Import an .osk to add a legacy mania skin.',settingsSearch:'Filters settings by their name or explanation. Clear the search to show the live preview again.'};
+const IDS={bindMode:'Select the key count whose bindings you want to edit. Click a lane button, then press its replacement key. Each lane needs a unique key.',previewKeys:'Key count shown by the live settings preview; this does not change the selected chart.',skinSelect:'Chooses the default LaiKit - Kezzie skin, built-in artwork, or a skin imported on this device. Import an .osk to add a legacy mania skin.',settingsSearch:'Filters settings by their name or explanation. Clear the search to show the live preview again.'};
 export function explainSettings(root=document.getElementById('settings')){
  if(!root)return;
  for(let input of root.querySelectorAll('[data-setting],#bindMode,#previewKeys,#skinSelect,#settingsSearch,[data-window]')){

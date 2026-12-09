@@ -1,0 +1,5 @@
+export const DEFAULT_SKIN_ID='default-laikit-kezzie-v1';
+export function migrateDefaultSkin(saved={}){return !saved.kezzieDefaultVersion&&(!saved.skinId||saved.skinId==='builtin')?{skinId:DEFAULT_SKIN_ID,kezzieDefaultVersion:1}:{skinId:saved.skinId||DEFAULT_SKIN_ID,kezzieDefaultVersion:1}}
+let bundled;
+export async function bundledSkin(){if(!bundled)bundled=fetch(new URL('default-skin.json',document.baseURI)).then(async response=>{if(!response.ok)throw Error('Default skin could not be loaded. Reload to retry.');let skin=await response.json();if(skin.id!==DEFAULT_SKIN_ID)throw Error('Unexpected default skin data.');return skin}).catch(error=>{bundled=null;throw error});return bundled}
+export async function skinAsset(skin,path,storage){let file=skin.files[path];if(!file)return null;if(skin.bundled){let bytes=Uint8Array.from(atob(file.data),c=>c.charCodeAt(0));return new Blob([bytes],{type:path.endsWith('.png')?'image/png':'audio/wav'})}return(await storage.get('skin-assets',file.id))?.blob||null}
