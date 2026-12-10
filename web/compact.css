@@ -1,0 +1,245 @@
+/* A denser menu workspace. Gameplay geometry remains controlled by playfield settings. */
+@media(min-width:621px){
+ header.app-rail{width:72px;padding:12px 6px 10px;gap:12px}
+ header.app-rail nav{gap:4px}
+ header.app-rail .nav{min-height:53px;padding:7px 2px;gap:4px}
+ .brand .brand-mark{width:32px;height:32px;font-size:24px}
+ .brand span{font-size:9px;letter-spacing:1.3px}
+ main#app{margin-left:72px;width:calc(100% - 72px)}
+ #connectionBanner{left:72px}
+ .workspace-bar{height:60px;padding:9px 18px;gap:18px}
+ .workspace-heading h1{font-size:21px}
+ .profile-overview{gap:18px}
+ .library-commandbar{height:44px;min-height:44px;padding:5px 16px}
+ .toolbar{padding:11px 14px 8px}
+ .toolbar input,.toolbar select{font-size:14px;min-height:35px}
+ .collection-filter{padding:0 14px 8px}
+ .list-label{padding:6px 16px;font-size:9px}
+ .chart-row{min-height:70px;padding:8px 13px;grid-template-columns:44px minmax(0,1fr) 166px;gap:10px}
+ .chart-icon{width:44px;height:44px}
+ .chart-copy b{font-size:14px;line-height:1.25}
+ .chart-copy small,.chart-copy em{font-size:12px;line-height:1.3;margin:2px 0 0}
+ .row-stats{font-size:13px}
+ .row-stats small{font-size:9px}
+ .drop-hint{min-height:34px;padding:7px 14px}
+ .inspector-cover{height:155px;min-height:110px}
+ .inspector-title{left:16px;right:16px;bottom:13px}
+ .inspector-title h2{font-size:22px}
+ .inspector-source{left:16px;top:11px}
+ .inspector-difficulty{padding:8px 16px}
+ .inspector-difficulty b{font-size:14px}
+ .inspector-tabs{padding:0 8px}
+ .inspector-tabs button{min-height:37px;font-size:14px;padding:7px}
+ .inspector-scroll{padding:14px 16px}
+ .chart-performance{margin-bottom:13px}
+ .chart-performance small{font-size:9px}
+ .chart-facts>div{padding-top:7px;padding-bottom:7px}
+ .chart-facts dt{font-size:12px}
+ .chart-facts dd{font-size:14px}
+ .playback-control{margin:15px 0}
+ .playback-control>label{font-size:14px}
+ .detail-best{padding-top:12px}
+ .detail-best p{font-size:14px}
+ .inspector-playdock{padding:10px 13px;gap:6px}
+ .inspector-playdock>button{min-height:41px;padding:8px 12px}
+ .inspector-playdock>div button{min-height:32px;font-size:12px}
+ .page{padding:20px}
+ .page-title{margin-bottom:18px}
+ .settings-sidebar{padding:16px 12px}
+ .settings-content{padding:20px 26px}
+ .setting-row{padding:13px 0}
+ .setting-name{font-size:14px}
+ .setting-row .setting-help{font-size:12px}
+ .setting-row .setting-control,.setting-row>input,.setting-row>select{font-size:14px}
+ .settings-section-heading{padding-bottom:12px;margin-bottom:12px}
+ .settings-section-heading p{font-size:14px}
+ #settingsCategories button{min-height:53px;padding:8px 11px}
+ #settingsCategories strong{font-size:14px}
+ .settings-preview{padding:16px;margin-top:18px}
+}
+@media(min-width:621px) and (max-width:1180px){
+ .chart-row{grid-template-columns:43px minmax(0,1fr) 100px}
+ .row-stats{grid-template-columns:30px 62px;gap:5px}
+ .row-stats>span:last-child{display:none}
+ .toolbar{flex-wrap:wrap}
+ .toolbar input{flex-basis:100%}
+ .toolbar select{flex:1;width:auto;max-width:none}
+ .settings-content{padding:18px}
+}
+@media(min-width:621px) and (max-width:900px){
+ .chart-row{grid-template-columns:44px minmax(0,1fr) 145px}
+ .row-stats{grid-template-columns:30px 65px 40px}
+ .row-stats>span:last-child{display:block}
+ .mobile-workspace-tabs button{min-height:40px;font-size:14px}
+ .inspector-cover{height:140px}
+ .chart-facts>div:nth-child(n){padding:8px}
+ .settings-content{padding:18px}
+}
+@media(min-width:1800px){
+ .chart-row{min-height:76px;grid-template-columns:48px minmax(0,1fr) 200px;padding:9px 18px}
+ .chart-icon{width:48px;height:48px}
+ .chart-copy b{font-size:15px}
+ .row-stats{grid-template-columns:40px 82px 50px;font-size:14px}
+ .inspector-cover{height:155px}
+}
+@media(max-width:620px){
+ .workspace-bar{height:54px;padding:6px 12px}
+ .workspace-bar #importTop{min-height:40px;font-size:12px}
+ .library-commandbar{height:48px;min-height:48px;padding:4px 12px}
+ .library-commandbar button,.library-tools summary{min-height:40px;padding:8px;font-size:12px}
+ .mobile-workspace-tabs button{min-height:40px;font-size:14px}
+ .toolbar{padding:9px 10px 7px}
+ .toolbar input,.toolbar select{font-size:14px;min-height:40px}
+ .collection-filter{padding:0 10px 7px}
+ .collection-filter button{min-height:40px;font-size:12px;padding:7px 10px}
+ .chart-row{min-height:74px;padding:8px 10px;gap:9px}
+ .chart-copy b{font-size:14px;line-height:1.25}
+ .chart-copy small,.chart-copy em{font-size:12px;line-height:1.3;margin:2px 0 0}
+ .chart-icon{width:43px;height:43px}
+ .row-stats{font-size:12px}
+ .row-stats>span:last-child{font-size:11px}
+ .list-label{font-size:9px;padding:6px 11px}
+ .list-label>span:last-child{display:none}
+ .drop-hint{padding:7px 10px;min-height:32px}
+ .inspector-cover{height:112px;min-height:100px}
+ .inspector-difficulty{padding:7px 14px}
+ .inspector-difficulty b{font-size:14px}
+ .inspector-tabs button{min-height:40px;font-size:14px}
+ .inspector-scroll{padding:12px 14px}
+ .chart-facts dt{font-size:12px}
+ .chart-facts dd{font-size:14px}
+ .playback-control>label{font-size:14px}
+ .rate-control button,.rate-control input{min-height:40px}
+ .rate-presets button{min-height:40px;font-size:12px}
+ .inspector-playdock{padding:8px 12px}
+ .inspector-playdock>button,.inspector-playdock>div button{min-height:40px;font-size:14px}
+ .file-actions button,.mods button{min-height:40px;font-size:14px}
+ #settingsCategories button{min-height:40px;padding:7px 10px}
+ #settingsCategories strong{font-size:14px}
+ .settings-content{padding:14px}
+ .setting-name{font-size:14px}
+ .setting-row .setting-help{font-size:12px}
+ .setting-row .setting-control,.setting-row>input,.setting-row>select{font-size:14px;min-height:40px}
+ .setting-row input[type=checkbox]{min-height:18px}
+ .settings-search-label input{min-height:40px;font-size:14px}
+ .page-title button,.workspace-tabs>button,.session-filter-options button,.history-row button,.dan-chart button{min-height:40px;font-size:14px}
+}
+@media(max-height:550px) and (min-width:621px){
+ header.app-rail{padding:4px 5px;gap:4px}
+ header.app-rail .nav{min-height:40px;padding:4px;gap:1px}
+ .workspace-bar{height:47px;padding:6px 16px}
+ .library-commandbar{height:38px;min-height:38px}
+ .inspector-cover{height:90px;min-height:90px}
+ .inspector-title h2{font-size:18px}
+ .inspector-difficulty{padding:5px 14px}
+ .inspector-tabs button{min-height:32px;padding:4px;font-size:13px}
+ .inspector-playdock{padding:7px 12px}
+}
+
+/* First-visit setup uses actual skin previews supplied by the bundled registry. */
+dialog.setup-dialog{width:min(860px,calc(100vw - 32px));max-width:860px;max-height:calc(100dvh - 32px);padding:0;border:1px solid #54748a;border-radius:8px;background:#122532;color:#e4eef7;overflow:hidden;font-size:16px;box-shadow:0 24px 90px #0008}
+.setup-dialog::backdrop{background:#030b13d9;backdrop-filter:blur(5px)}
+.setup-heading{display:flex;justify-content:space-between;gap:20px;padding:25px 28px 18px}
+.setup-eyebrow{font-size:11px;letter-spacing:1.8px;color:#9fcab9}
+.setup-heading h2{font-size:29px;line-height:1.15;letter-spacing:-.7px;margin:8px 0}
+.setup-heading p{font-size:14px;line-height:1.5;color:#a8bfce;margin:0;max-width:590px}
+.setup-close{flex:none;align-self:flex-start;width:40px;min-height:40px;padding:0;font-size:26px;line-height:1;background:none;border-color:transparent;color:#9eb6c6}
+.setup-steps{display:flex;gap:25px;padding:0 28px;border-bottom:1px solid #3b596e}
+.setup-steps button{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 0;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#8faabd;font-size:14px}
+.setup-steps button span{display:grid;place-items:center;width:21px;height:21px;border:1px solid #597889;border-radius:50%;font-size:12px}
+.setup-steps [aria-current=step]{border-bottom-color:#85dfbf;color:#c5eedc}
+.setup-steps [aria-current=step] span{background:#85dfbf;color:#133225;border-color:#85dfbf}
+.setup-content{padding:21px 28px 9px;max-height:calc(100dvh - 305px);min-height:100px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.setup-section-heading{margin-bottom:17px}
+.setup-section-heading h3{font-size:19px;color:#e4eef7;margin:0 0 5px}
+.setup-section-heading p,.setup-skin-note{font-size:14px;line-height:1.45;color:#91aebf;margin:0}
+.setup-skin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.setup-skin{position:relative;display:flex;align-items:center;gap:13px;min-width:0;min-height:94px;padding:11px;text-align:left;border:1px solid #3e5d72;background:#192f3e;border-radius:5px;color:#dcecf3}
+.setup-skin:hover{border-color:#86b4c3;background:#213f4d}
+.setup-skin[aria-checked=true]{border-color:#85dfbf;background:#23473f;box-shadow:inset 3px 0 #85dfbf}
+.setup-skin-preview{display:flex;align-items:center;justify-content:center;flex:none;width:64px;height:64px;overflow:hidden;background:#08121b;border:1px solid #395264;border-radius:4px}
+.setup-skin-preview img{display:block;width:56px;max-height:56px;object-fit:contain;image-rendering:auto}
+.setup-skin-preview>span{font-size:12px;text-align:center;line-height:1.25;color:#91aebf}
+.setup-skin-copy{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:18px}
+.setup-skin-copy strong{font-size:14px;line-height:1.3;font-weight:650;overflow-wrap:anywhere;color:#e4f2f6}
+.setup-skin-copy>span{font-size:12px;line-height:1.3;color:#94b5c8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.setup-skin-copy small{font-size:12px;line-height:1.3;color:#a4cfbc}
+.setup-skin-check{position:absolute;right:11px;top:12px;color:#adeacc;font-size:17px;visibility:hidden}
+.setup-skin[aria-checked=true] .setup-skin-check{visibility:visible}
+.setup-skin-note{margin:12px 0 0;font-size:12px}
+.setup-selected-skin{display:flex;align-items:center;gap:12px;padding:11px 13px;margin-bottom:19px;border:1px solid #3f6577;border-radius:4px;background:#193747;min-width:0}
+.setup-selected-skin>img{width:36px;height:36px;object-fit:contain}
+.setup-selected-skin>div{display:flex;flex-direction:column;flex:1;min-width:0}
+.setup-selected-skin strong{font-size:14px;color:#d7efe4;overflow-wrap:anywhere}
+.setup-selected-skin span{font-size:12px;color:#94b5c8}
+.setup-change-skin{flex:none;min-height:40px;font-size:12px;padding:7px 10px}
+.setup-fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}
+.setup-fieldset legend{font-size:14px;font-weight:600;color:#d7e8ee;padding:0;margin-bottom:9px}
+.setup-choices{display:flex;gap:8px;min-width:0}
+.setup-choices button{min-height:44px;flex:1;font-size:14px;border-color:#45647b;background:#1b3445;color:#b5ccdb}
+.setup-choices [aria-checked=true]{background:#2b5146;border-color:#85dfbf;color:#c9f2df}
+.setup-field-help{font-size:12px;line-height:1.5;color:#9eb8c9;margin:8px 0 0}
+.setup-bindings{display:flex;gap:5px;margin-top:10px;flex-wrap:wrap}
+.setup-bindings kbd{display:grid;place-items:center;min-width:34px;min-height:29px;padding:3px 9px;border:1px solid #4b6e82;border-radius:4px;background:#183444;color:#c8deeb;font:12px/1.4 'Segoe UI',system-ui,sans-serif;opacity:1}
+.setup-speed{display:grid;grid-template-columns:1fr 150px;gap:8px 16px;margin-bottom:20px;align-items:center}
+.setup-speed>label{font-size:14px;font-weight:600;margin:0;color:#d7e8ee}
+.setup-speed>label span{display:block;font-size:12px;font-weight:400;color:#91aebf;margin-top:3px}
+.setup-speed-control{display:flex;align-items:stretch;gap:5px}
+.setup-speed-control input{width:62px;min-width:0;min-height:44px;font-size:16px;text-align:center;padding:7px 5px;font-variant-numeric:tabular-nums;appearance:textfield}
+.setup-speed-control input::-webkit-inner-spin-button,.setup-speed-control input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.setup-speed-control button{width:39px;min-height:44px;flex:none;font-size:20px;padding:5px}
+.setup-speed>p{grid-column:1/-1;margin:0}
+.setup-directions button{text-align:left;padding:11px 13px;min-width:0}
+.setup-directions strong{display:block;font-size:14px;font-weight:600;margin-bottom:3px}
+.setup-directions span{font-size:12px;line-height:1.4;color:#a1becd;display:block}
+.setup-status{font-size:14px;line-height:1.45;color:#f5c5a6;margin:0;padding:0 28px;min-height:0}
+.setup-status:not(:empty){padding-top:8px;padding-bottom:8px}
+.setup-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 28px;border-top:1px solid #3c596d;background:#102330}
+.setup-footer button{min-height:42px;font-size:14px;padding:9px 15px}
+.setup-later{background:none;border-color:transparent;color:#9eb8ca}
+.setup-footer-actions{display:flex;align-items:center;gap:8px}
+.setup-dialog button:disabled,.setup-dialog input:disabled{opacity:.55;cursor:wait}
+@media(max-width:620px){
+ dialog.setup-dialog{width:calc(100vw - 20px);max-height:calc(100dvh - 20px);border-radius:6px}
+ .setup-heading{padding:19px 17px 15px;gap:10px}
+ .setup-heading h2{font-size:25px}
+ .setup-heading p{font-size:14px}
+ .setup-eyebrow{font-size:10px;letter-spacing:1.3px}
+ .setup-steps{padding:0 17px;gap:24px}
+ .setup-content{padding:17px 16px 12px;max-height:calc(100dvh - 300px)}
+ .setup-skin-grid{grid-template-columns:1fr;gap:8px}
+ .setup-skin{min-height:80px;padding:9px;gap:11px}
+ .setup-skin-preview{width:53px;height:53px}
+ .setup-skin-preview img{width:47px;max-height:47px}
+ .setup-skin-copy strong{font-size:14px}
+ .setup-section-heading{margin-bottom:13px}
+ .setup-section-heading h3{font-size:18px}
+ .setup-section-heading p{font-size:14px}
+ .setup-selected-skin{padding:10px;gap:9px;margin-bottom:17px;flex-wrap:wrap}
+ .setup-change-skin{margin-left:auto}
+ .setup-directions{flex-direction:column}
+ .setup-directions button{min-height:62px}
+ .setup-footer{padding:13px 15px;gap:5px}
+ .setup-footer button{padding:9px 11px}
+ .setup-status{padding-left:17px;padding-right:17px}
+}
+@media(max-height:550px){
+ .setup-heading{padding-top:15px;padding-bottom:12px}
+ .setup-heading h2{font-size:23px;margin:4px 0}
+ .setup-heading p{display:none}
+ .setup-steps button{min-height:37px;padding:5px 0}
+ .setup-content{max-height:calc(100dvh - 217px);padding-top:14px}
+ .setup-footer{padding-top:10px;padding-bottom:10px}
+}
+
+/* Keep setup navigation independent of the menu rail's mobile reset. */
+dialog.setup-dialog .setup-steps{gap:25px!important}
+@media(min-width:621px){
+ .setup-heading{padding:18px 24px 12px}
+ .setup-heading h2{font-size:26px;margin:6px 0}
+ .setup-content{padding:16px 24px 9px;max-height:calc(100dvh - 280px)}
+ .setup-section-heading{margin-bottom:12px}
+ .setup-skin{min-height:78px;padding:9px;gap:11px}
+ .setup-skin-preview{width:50px;height:50px}
+ .setup-skin-preview img{width:46px;max-height:46px}
+}

@@ -94,3 +94,9 @@ Trainer PP (tPP) is a local estimate, separate from official osu! PP. Mania stra
 ## Session workspace
 
 The UI uses a persistent navigation rail and a viewport-sized song selector. The catalog and tabbed chart inspector scroll independently. Overview, Practice, and Files share a pinned Play dock; catalog selection supports arrows/Home/End and keeps its scroll position. On phones the catalog and chart setup are separate views above a bottom navigation bar. Preferences use category navigation and search across individual setting rows. Progress separates Best plays from a searchable session log with full/practice/partial filters.
+
+## Included skins and quick setup
+
+First-visit setup lets players choose from LaiKit - Kezzie, Hoshimachi Suisei, intelzoz clouds, noober No outline, meowmeowmeow, IceTea Orbs and BARbie, then choose a key mode, osu!mania scroll speed and scroll direction. Reopen it from Settings → Quick setup. Choices save on this device. Skin previews use original sprites; full packs load only when selected and cache for offline use. The menus use smaller navigation, rows and spacing.
+
+Original oversized LN textures are stored as lossless PNG strip atlases, preserving source pixels and native dimensions. Imported LN bodies retain their original opacity and repeat scale; held heads remain visible. The original archives can regenerate the packs with scripts/bundle-skins.mjs and scripts/restore-kezzie-bodies.ps1. Only referenced mania assets and a hit sample are included. Unsupported key modes use available fallbacks; the setup lists complete native sprite modes.
